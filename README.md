@@ -6,7 +6,7 @@ An embedded HTTP web server developed using STM32 and the W5500 Ethernet control
 
 The implementation uses SPI for Ethernet communication, SDIO with FatFs for SD card operations, and UART for debugging and hardware validation.
 
-![Dashboard](STM32-W5500-SD_Embedded_webserver/Dashboard.png)
+
 
 ## System Architecture
 
@@ -91,13 +91,13 @@ HTML sent = 82832
 
 **Web interface accessed using the DHCP-assigned IP:**
 
-![DHCP Assigned IP](Screenshots/login.webp)
+![DHCP Assigned IP](STM32-W5500-SD_Embedded_webserver/Dashboard.png)
 
 ### 1.3 Static IP Configuration
 
 The user can configure the IP address, subnet mask, gateway and DNS server directly through the device configuration page.
 
-![Network Configuration](Screenshots/network-configuration.webp)
+![Network Configuration](STM32-W5500-SD_Embedded_webserver/Network-configuration.png)
 
 ### Static IP Configuration Flow
 
@@ -224,7 +224,7 @@ The calculated values are returned to the browser as a JSON response through the
 | Free Capacity | Approximately 14.83 GiB |
 | Storage Utilization | 0.01276% |
 
-![SD Card Storage](Screenshots/sd-card-manager.webp)
+![SD Card Storage](STM32-W5500-SD_Embedded_webserver/SD card Info.png)
 
 ### 2.3 File Upload
 
@@ -232,7 +232,7 @@ Files can be selected from the computer and uploaded directly to the SD card thr
 
 The uploaded files are stored inside the `UPLOADS` directory with their original filenames.
 
-![File Selection](Screenshots/file-selection.webp)
+![File Selection](STM32-W5500-SD_Embedded_webserver/File selection.png)
 
 ### File Upload Implementation Flow
 
@@ -271,7 +271,7 @@ Upload complete: 11506 bytes in 737 ms
 - Upload duration: 737 ms
 - Destination: `/UPLOADS/live-data (1).json`
 
-![Successful File Upload](Screenshots/file-upload.webp)
+![Successful File Upload](STM32-W5500-SD_Embedded_webserver/File Upload Success.png)
 
 ### 2.4 Directory Browsing and File Management
 
@@ -330,8 +330,7 @@ File sent: 1150143/1150143 bytes, read result=0
 
 The system successfully transmitted a JSON file of approximately 1.10 MiB from the SD card to the browser.
 
-![Large JSON File Viewing](Screenshots/large-file-view.png)
-
+![Large JSON File Viewing](STM32-W5500-SD_Embedded_webserver/SD File view.png)
 ---
 
 ## 3. HTTP Endpoints
