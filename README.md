@@ -6,7 +6,7 @@ An embedded HTTP web server developed using STM32 and the W5500 Ethernet control
 
 The implementation uses SPI for Ethernet communication, SDIO with FatFs for SD card operations, and UART for debugging and hardware validation.
 
-![Dashboard](Screenshots/dashboard.webp)
+![Dashboard](STM32-W5500-SD_Embedded_webserver/Dashboard.png)
 
 ## System Architecture
 
